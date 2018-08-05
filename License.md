@@ -1,1 +1,1 @@
-Retro Music Player is released under the GNU General Public License v3.0 (GPLv3), which can be found here: [License](LICENSE.md)
+Retro Music Player is released under the GNU General Public License v3.0 (GPLv3), which can be found here: [License](https://github.com/h4h13/RetroMusicPlayer/blob/master/LICENSE)
